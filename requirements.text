@@ -1,0 +1,8 @@
+streamlit
+chromadb
+ollama
+beautifulsoup4
+requests
+python-dotenv
+praw
+tqdm
